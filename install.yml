@@ -1,0 +1,83 @@
+remove:
+  - vi
+  - vim
+  - neovim
+  - nano
+  - micro
+base-plus:
+  - base-devel
+  - rclone
+  - fastfetch
+  - octopi
+dictionaries:
+  - gspell
+  - aspell 
+  - hspell 
+  - nuspell 
+  - libvoikko
+productivity:
+  - libreoffice-fresh
+  - onlyoffice-bin
+  - obsidian
+  - qownnotes
+fonts:
+  - ttf-carlito
+  - ttf-ms-fonts
+  - ttf-liberation
+dev-apps:
+  - visual-studio-code-bin
+  - virt-manager
+  - qemu-desktop
+  - kate
+  - konsole
+  - kompare
+  - kdiff3
+  - meld
+browsers:
+  - firefox
+  - chromium
+  - microsoft-edge-stable-bin
+  - google-chrome
+  - brave-bin
+  - thunderbird
+
+development:
+  - jdk-openjdk
+  - dotnet-sdk
+  - aspnet-targeting-pack
+  - aspnet-runtime
+  - composer
+  - php-sqlite
+  - nodejs
+  - npm
+
+containers:
+  - docker
+  - docker-compose
+  - podman
+  - podman-compose
+  - podman-docker
+  - podman-desktop
+
+gaming:
+  - heroic-games-launcher
+  - bottles
+  - proton-ge-custom
+  - winetricks
+  - protontricks
+  - protonup-qt
+  - vulkan-tools
+gaming2:
+  - gamescope
+  - goverlay
+  - lutris
+  - steam
+  - mangohud
+  - dosbox-staging
+handheld:
+  - hhd
+  - adjustor
+  - hhd-ui
+ai: 
+  - ollama
+  - openclaw
