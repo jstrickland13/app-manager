@@ -1,9 +1,0 @@
-#!/bin/sh
-
-sudo mv \
-    /usr/share/applications/linguist.desktop \
-    /usr/share/applications/assistant.desktop \
-    /usr/share/applications/qdbusviewer.desktop \
-    /usr/share/applications/designer.desktop \
-    /usr/share/applications/electron37.desktop \
-    /root/
